@@ -1,0 +1,16 @@
+bin/
+obj/
+node_modules/
+.env*
+*.onnx*
+*.pt
+*.pdb
+*.jsonl
+*.xml
+Data/
+data/
+Samples/
+__pycache__/
+base/
+checkpoints/
+*.log
