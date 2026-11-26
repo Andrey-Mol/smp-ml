@@ -1,0 +1,147 @@
+{
+ "args": {
+  "top": 4,
+  "lr": 3e-05,
+  "head_lr": 0.001,
+  "epochs": 3,
+  "bs": 16,
+  "lam": 0.0,
+  "train_n": 0,
+  "name": "top4_lr3e-5_nolam",
+  "save": false
+ },
+ "epochs": [
+  {
+   "epoch": 1,
+   "loss": 0.423,
+   "val": {
+    "pain": {
+     "precision": 0.945,
+     "recall": 0.92,
+     "f1": 0.932
+    },
+    "oncology": {
+     "precision": 1.0,
+     "recall": 0.795,
+     "f1": 0.886
+    },
+    "vaccine": {
+     "precision": 1.0,
+     "recall": 0.949,
+     "f1": 0.974
+    },
+    "seizures": {
+     "precision": 0.945,
+     "recall": 0.92,
+     "f1": 0.932
+    },
+    "vomiting": {
+     "precision": 0.977,
+     "recall": 0.97,
+     "f1": 0.974
+    },
+    "macro_f1": 0.9396,
+    "token_f1": 0.0357
+   },
+   "elapsed_s": 207
+  },
+  {
+   "epoch": 2,
+   "loss": 0.0725,
+   "val": {
+    "pain": {
+     "precision": 0.987,
+     "recall": 0.991,
+     "f1": 0.989
+    },
+    "oncology": {
+     "precision": 0.987,
+     "recall": 0.904,
+     "f1": 0.943
+    },
+    "vaccine": {
+     "precision": 1.0,
+     "recall": 0.974,
+     "f1": 0.987
+    },
+    "seizures": {
+     "precision": 0.986,
+     "recall": 0.96,
+     "f1": 0.973
+    },
+    "vomiting": {
+     "precision": 0.993,
+     "recall": 1.0,
+     "f1": 0.996
+    },
+    "macro_f1": 0.9777,
+    "token_f1": 0.033
+   },
+   "elapsed_s": 400
+  },
+  {
+   "epoch": 3,
+   "loss": 0.0307,
+   "val": {
+    "pain": {
+     "precision": 0.991,
+     "recall": 0.987,
+     "f1": 0.989
+    },
+    "oncology": {
+     "precision": 0.987,
+     "recall": 0.916,
+     "f1": 0.95
+    },
+    "vaccine": {
+     "precision": 1.0,
+     "recall": 0.991,
+     "f1": 0.996
+    },
+    "seizures": {
+     "precision": 0.986,
+     "recall": 0.947,
+     "f1": 0.966
+    },
+    "vomiting": {
+     "precision": 0.993,
+     "recall": 1.0,
+     "f1": 0.996
+    },
+    "macro_f1": 0.9794,
+    "token_f1": 0.0332
+   },
+   "elapsed_s": 632
+  }
+ ],
+ "best_val_macro_f1": 0.9794,
+ "test": {
+  "pain": {
+   "precision": 0.992,
+   "recall": 0.81,
+   "f1": 0.892
+  },
+  "oncology": {
+   "precision": 0.94,
+   "recall": 0.681,
+   "f1": 0.79
+  },
+  "vaccine": {
+   "precision": 0.991,
+   "recall": 0.669,
+   "f1": 0.799
+  },
+  "seizures": {
+   "precision": 0.679,
+   "recall": 0.321,
+   "f1": 0.436
+  },
+  "vomiting": {
+   "precision": 0.938,
+   "recall": 0.44,
+   "f1": 0.599
+  },
+  "macro_f1": 0.7031,
+  "token_f1": 0.039
+ }
+}
