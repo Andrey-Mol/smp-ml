@@ -1,0 +1,29 @@
+{
+ "model_fp32.onnx": {
+  "macro_f1": 0.7393,
+  "per_label_f1": {
+   "pain": 0.958,
+   "oncology": 0.827,
+   "vaccine": 0.852,
+   "seizures": 0.459,
+   "vomiting": 0.6
+  },
+  "latency_ms_mean": 121.4,
+  "latency_ms_p95": 176.0,
+  "size_mb": 678.1
+ },
+ "model.onnx": {
+  "macro_f1": 0.7161,
+  "per_label_f1": {
+   "pain": 0.954,
+   "oncology": 0.832,
+   "vaccine": 0.818,
+   "seizures": 0.439,
+   "vomiting": 0.538
+  },
+  "latency_ms_mean": 28.8,
+  "latency_ms_p95": 39.7,
+  "size_mb": 170.1
+ },
+ "onnxruntime": "1.32.0"
+}
