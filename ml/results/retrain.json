@@ -1,0 +1,81 @@
+{
+ "args": {
+  "top": 4,
+  "lr": 0.0001,
+  "head_lr": 0.001,
+  "epochs": 1,
+  "bs": 16,
+  "lam": 1.0,
+  "train_n": 0,
+  "name": "retrain",
+  "save": true,
+  "data": "../data_retrain",
+  "init": "checkpoints/final.pt"
+ },
+ "epochs": [
+  {
+   "epoch": 1,
+   "loss": 0.0111,
+   "val": {
+    "pain": {
+     "precision": 0.991,
+     "recall": 0.996,
+     "f1": 0.993
+    },
+    "oncology": {
+     "precision": 0.988,
+     "recall": 0.976,
+     "f1": 0.982
+    },
+    "vaccine": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "seizures": {
+     "precision": 0.987,
+     "recall": 1.0,
+     "f1": 0.993
+    },
+    "vomiting": {
+     "precision": 0.985,
+     "recall": 1.0,
+     "f1": 0.993
+    },
+    "macro_f1": 0.9922,
+    "token_f1": 0.9783
+   },
+   "elapsed_s": 217
+  }
+ ],
+ "best_val_macro_f1": 0.9922,
+ "test": {
+  "pain": {
+   "precision": 0.959,
+   "recall": 0.959,
+   "f1": 0.959
+  },
+  "oncology": {
+   "precision": 0.991,
+   "recall": 0.79,
+   "f1": 0.879
+  },
+  "vaccine": {
+   "precision": 0.984,
+   "recall": 0.698,
+   "f1": 0.816
+  },
+  "seizures": {
+   "precision": 0.769,
+   "recall": 0.357,
+   "f1": 0.488
+  },
+  "vomiting": {
+   "precision": 1.0,
+   "recall": 0.341,
+   "f1": 0.509
+  },
+  "macro_f1": 0.7302,
+  "token_f1": 0.7245
+ }
+}
