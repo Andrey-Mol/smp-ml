@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="124" height="22" role="img" aria-label="Открыть демо">
+  <rect width="124" height="22" rx="4" fill="#087568"/>
+  <path fill="white" d="M10 6v10l8-5z"/>
+  <text x="26" y="15" font-family="Verdana, DejaVu Sans, sans-serif" font-size="12" fill="white">Открыть демо</text>
+</svg>
